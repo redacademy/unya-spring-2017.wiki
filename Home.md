@@ -1,1 +1,1 @@
-Welcome to the unya-spring-2017 wiki!
+Read about Git flow: [Git Flow Steps](https://github.com/redacademy/unya-spring-2017/wiki/Git-Flow)
